@@ -1,0 +1,35 @@
+Update: Check error in console log, after attempting to enter digits. Error will occur in Balance.js
+
+
+
+
+Question to be sent: 
+Where do I get the addresses for the config.json file?
+Why hasn't the connected metamask account see any changes. 
+Why doesn't the UI for the website update when it is connected to
+the metamask account.
+
+
+
+Your config.json should have the addresses of your contracts. After you start the hardhat node, 
+you'll have to deploy your contracts with `npx hardhat run scripts/1_deploy.js --network localhost`
+and that should give you the addresses you'll put in your config.json.
+Make sure to take notes for yourself so you can reference later on. 
+I do notice the months between questions you ask and 
+I'm not sure what lesson you are on or how fast you are going through the course but 
+try to make sure you work through any courses you take at a good pace,
+ otherwise the concepts you're 
+learning won't stick and it'll be harder to get out of the initial tutorial phase in your learning
+
+
+Issue: Disconnection between frontend and backend of website
+Possible cause: Incorrectly intialized Metamask account(s) - true! resolved.
+
+Issue: The wrong account keeps connecting to the website - solved
+
+Issue:  It seems that I've run into a technical issue with Metamask. 
+I'm using version 13.14.2 which simply will not allow me to copy the private key. 
+
+
+
+

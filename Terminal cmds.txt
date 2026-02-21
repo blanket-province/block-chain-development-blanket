@@ -1,0 +1,18 @@
+Starting the blockchain: npx hardhat node
+
+Blockchain interactions: npx hardhat run --network localhost scripts/1_deploy.js --
+-- npx hardhat run --network localhost scripts/2_seed-exchange.js
+
+Website server: npm run start
+
+Your config.json should have the addresses of your contracts. After you start the hardhat node, 
+you'll have to deploy your contracts with `npx hardhat run scripts/1_deploy.js --network localhost`
+and that should give you the addresses you'll put in your config.json.
+Make sure to take notes for yourself so you can reference later on. 
+I do notice the months between questions you ask and 
+I'm not sure what lesson you are on or how fast you are going through the course but 
+try to make sure you work through any courses you take at a good pace,
+ otherwise the concepts you're 
+learning won't stick and it'll be harder to get out of the initial tutorial phase in your learning
+
+
