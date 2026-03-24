@@ -12,9 +12,24 @@
     "mDAI": {
       "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
     },
-    "explorerURL": "#"
+    "explorerURL": "#" 
   },
   "11155111": {
+    "exchange": {
+      "address": "0xA2dC6f15d86ea28aB47C9fAbB7aECe91cE94A5e3"
+    },
+    "DApp": {
+      "address": "0x05ab79031c3D02deF4084AFC2fBdE7608140a065"
+    },
+    "mETH": {
+      "address": "0xed88f0db5CeeDA1e86034f6783EA486dfae0EEc2"
+    },
+    "mDAI": {
+      "address": "0x32c95ee7EE13a1510219A30F1aaD44B900e3a9da"
+    },
+    "explorerURL": "https://sepolia.etherscan.io/" 
+  },
+  "80002": {
     "exchange": {
       "address": "0x0950eF36a263370717D0c6759db1A1e492B7CF42"
     },
@@ -27,6 +42,6 @@
     "mDAI": {
       "address": "0xa41325EBE748A999908a87A91B5d7d5A6AAf1D6A"
     },
-    "explorerURL": "https://sepolia.etherscan.io/"
+    "explorerURL": "https://amoy.polygonscan.com/"
   }
 }
